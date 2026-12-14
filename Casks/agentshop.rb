@@ -7,7 +7,7 @@ cask "agentshop" do
   desc "Read-only desktop quota aggregator for Trae CN, WorkBuddy and Qoder CN"
   homepage "https://github.com/llmons/homebrew-tap"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "AgentShop.app"
 

@@ -6,8 +6,11 @@ AgentShop 聚合 Trae CN、WorkBuddy（CodeBuddy CN）、Qoder CN 的免费额�
 
 ```sh
 brew tap llmons/tap
+brew trust llmons/tap
 brew install --cask agentshop
 ```
+
+Homebrew 7 起安装第三方 tap 的 cask 前需要先 `brew trust`。
 
 升级：
 
