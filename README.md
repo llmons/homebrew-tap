@@ -28,7 +28,7 @@ brew uninstall --zap --cask agentshop
 
 说明：
 
-- 应用使用 ad-hoc 签名，未做 Apple 公证。通过本 tap 安装时 cask 会自动移除 quarantine，正常打开；若手动从浏览器下载 dmg，首次打开可能被 Gatekeeper 拦截，可执行：
+- 应用使用 ad-hoc 签名，未做 Apple 公证。通过本 tap 安装时 cask 会自动移除 quarantine，正常打开；若手动从发布页下载 zip，首次打开可能被 Gatekeeper 拦截，可执行：
   ```sh
   xattr -dr com.apple.quarantine /Applications/AgentShop.app
   ```

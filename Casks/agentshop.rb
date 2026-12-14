@@ -1,8 +1,8 @@
 cask "agentshop" do
-  version "0.1.0"
-  sha256 "ec995d73d419bbe7f069055b220d7d0116b86857382135ff8219c014e67aac35"
+  version "0.1.1"
+  sha256 "60d6399dd35e374046953b347489909da62b17699b8dd069aedfd410929d91f2"
 
-  url "https://github.com/llmons/homebrew-tap/releases/download/v#{version}/agentshop-#{version}-arm64.dmg"
+  url "https://github.com/llmons/homebrew-tap/releases/download/v#{version}/agentshop-#{version}-arm64.zip"
   name "AgentShop"
   desc "Read-only desktop quota aggregator for Trae CN, WorkBuddy and Qoder CN"
   homepage "https://github.com/llmons/homebrew-tap"
