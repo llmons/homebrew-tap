@@ -13,7 +13,7 @@ cask "agentshop" do
 
   postflight_steps do
     run "/usr/bin/xattr",
-        args: ["-dr", "com.apple.quarantine", "{{appdir}}/AgentShop.app"],
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/AgentShop.app"],
         writable_paths: ["{{appdir}}/AgentShop.app"]
   end
 
