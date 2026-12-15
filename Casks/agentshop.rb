@@ -1,6 +1,6 @@
 cask "agentshop" do
-  version "0.1.4"
-  sha256 "86ff713884405974adceaf7628955f806b3cbb814f4493010350554c920435d3"
+  version "0.1.5"
+  sha256 "fe27e255ab9b1c7a629bf950b2b67bb8f9529a55374c292e1195b2e7377fa45f"
 
   url "https://github.com/llmons/homebrew-tap/releases/download/v#{version}/agentshop-#{version}-arm64.zip"
   name "AgentShop"
