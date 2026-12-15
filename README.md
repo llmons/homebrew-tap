@@ -2,7 +2,7 @@
 
 ## AgentShop
 
-AgentShop 聚合 Trae CN、WorkBuddy（CodeBuddy CN）、Qoder CN 的免费额度，只读查询，并可启动三个桌面客户端。
+AgentShop aggregates the free quota of Trae CN, WorkBuddy (CodeBuddy CN), and Qoder CN with read-only queries, and can launch the three desktop clients.
 
 ```sh
 brew tap llmons/tap
@@ -10,29 +10,29 @@ brew trust llmons/tap
 brew install --cask agentshop
 ```
 
-Homebrew 7 起安装第三方 tap 的 cask 前需要先 `brew trust`。
+Starting with Homebrew 7, installing casks from a third-party tap requires running `brew trust` first.
 
-升级：
+Upgrade:
 
 ```sh
 brew upgrade --cask agentshop
 ```
 
-卸载：
+Uninstall:
 
 ```sh
 brew uninstall --cask agentshop
-# 可选：连同本地快照与日志一起清理
+# Optional: also remove local snapshots and logs
 brew uninstall --zap --cask agentshop
 ```
 
-说明：
+Notes:
 
-- 应用使用 ad-hoc 签名，未做 Apple 公证。通过本 tap 安装时 cask 会自动移除 quarantine，正常打开；若手动从发布页下载 zip，首次打开可能被 Gatekeeper 拦截，可执行：
+- The app is ad-hoc signed and not notarized by Apple. When installed via this tap, the cask automatically removes the quarantine attribute so the app opens normally. If you download the zip manually from the releases page, Gatekeeper may block it on first launch; run:
   ```sh
   xattr -dr com.apple.quarantine /Applications/AgentShop.app
   ```
-- `--zap` 不会删除钥匙串中的 Qoder PAT；如需彻底清理：
+- `--zap` does not delete the Qoder PAT from the Keychain. To remove it completely:
   ```sh
   security delete-generic-password -s "AgentShop:qoder-pat" -a qoder
   ```
