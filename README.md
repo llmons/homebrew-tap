@@ -2,7 +2,7 @@
 
 ## AgentShop
 
-AgentShop aggregates the free quota of Trae CN, WorkBuddy (CodeBuddy CN), and Qoder CN with read-only queries, and can launch the three desktop clients.
+AgentShop aggregates the free quota of Trae CN / Trae, WorkBuddy / WorkBuddy AI, and Qoder CN / Qoder with read-only queries, and can launch and install the six desktop clients.
 
 ```sh
 brew tap llmons/tap
@@ -32,7 +32,8 @@ Notes:
   ```sh
   xattr -dr com.apple.quarantine /Applications/AgentShop.app
   ```
-- `--zap` does not delete the Qoder PAT from the Keychain. To remove it completely:
+- `--zap` does not delete the Qoder PATs from the Keychain. To remove them completely:
   ```sh
   security delete-generic-password -s "AgentShop:qoder-pat" -a qoder
+  security delete-generic-password -s "AgentShop:qoder-pat-intl" -a qoder-intl
   ```
