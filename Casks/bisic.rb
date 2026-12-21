@@ -7,8 +7,8 @@ cask "bisic" do
   desc "Bilibili favorites audio player"
   homepage "https://github.com/llmons/homebrew-tap"
 
-  depends_on macos: :ventura
   depends_on arch: :arm64
+  depends_on macos: :ventura
 
   app "bisic.app"
 
