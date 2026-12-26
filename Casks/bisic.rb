@@ -1,6 +1,6 @@
 cask "bisic" do
-  version "0.17.0"
-  sha256 "6a4397167796f7080d18f5307ab275d57b3786b41e8a58cddea2a23e1c64ba52"
+  version "0.18.0"
+  sha256 "918706e055c4ea7589b6d0f931e5ae39a3af3fa3148259158367be9a2f7a35b3"
 
   url "https://github.com/llmons/homebrew-tap/releases/download/bisic-v#{version}/bisic-#{version}-arm64.dmg"
   name "bisic"
